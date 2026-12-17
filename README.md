@@ -6,7 +6,7 @@
 <p><sub>RECRUITER SIGNAL BRIEF · sachinongith</sub></p>
 <h1>Battuuu</h1>
 <h2>Backend or systems engineer</h2>
-<p>What?! -boe jiden</p>
+<p>| Codeforces Candidate Master (1900+, Top 2%) | Software Developer | Python & C++ | Automation, Web Scraping, Backend & APIs | Algorithm Optimization & DSA Mentor</p>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in India/Maharashtra</sub></p>
 <p><a href="https://github.com/sachinongith">GitHub</a></p>
