@@ -5,8 +5,8 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · sachinongith</sub></p>
 <h1>Battuuu</h1>
-<h2>Backend or systems engineer</h2>
-<p>| Codeforces Master (2100+, Top 2%) | Software Developer | Python & C++ | Automation, Web Scraping, Backend & APIs | Algorithm Optimization & DSA Mentor</p>
+<h2>Frontend or full-stack engineer</h2>
+<p>| Codeforces Master (2100+, Top 2%) | Software Developer | Python &amp; C++ | Automation, Web Scraping, Backend &amp; APIs</p>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in India/Maharashtra</sub></p>
 <p><a href="https://github.com/sachinongith">GitHub</a></p>
@@ -22,21 +22,21 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Backend or systems engineer · Java · Python</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>3 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>243 contributions · 28 active days</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Java · TypeScript · PLpgSQL</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>5 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>291 contributions · 38 active days</p></td>
 </tr>
 </table>
 
-<p><sub>What?! -boe jiden</sub></p>
+<p><sub>| Codeforces Master (2100+, Top 2%) | Software Developer | Python &amp; C++ | Automation, Web Scraping, Backend &amp; APIs</sub></p>
 
 <h2>Proof at a glance</h2>
 
 <table width="100%">
 <tr>
-<td width="25%" align="center"><strong>3</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>5</strong><br /><sub>Repositories</sub></td>
 <td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>243</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>291</strong><br /><sub>Contributions</sub></td>
 <td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
 </tr>
 </table>
@@ -54,23 +54,24 @@
 <tr>
 <td width="58%" valign="top">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=sachinongith&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F305411645%3Fu%3D5f361a94d5a694bae9eb0b92dcb084ea443e2d8a%26v%3D4&repos=sachinongith%2FTicTacToe%2Csachinongith%2FSachinOnGitH%2Csachinongith%2FCodeForcesSubmissions&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=sachinongith&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F305411645%3Fu%3D5f361a94d5a694bae9eb0b92dcb084ea443e2d8a%26v%3D4&repos=sachinongith%2FTicTacToe%2Csachinongith%2FSachinOnGitH%2Csachinongith%2FCodeForcesSubmissions&v=recruiter-projects-1&mode=dark" width="100%" alt="Battuuu selected projects" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=sachinongith&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F305411645%3Fu%3D5f361a94d5a694bae9eb0b92dcb084ea443e2d8a%26v%3D4&repos=sachinongith%2Fportfolio%2Csachinongith%2Flocal-helper%2Csachinongith%2FTicTacToe%2Csachinongith%2FSachinOnGitH&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=sachinongith&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F305411645%3Fu%3D5f361a94d5a694bae9eb0b92dcb084ea443e2d8a%26v%3D4&repos=sachinongith%2Fportfolio%2Csachinongith%2Flocal-helper%2Csachinongith%2FTicTacToe%2Csachinongith%2FSachinOnGitH&v=recruiter-projects-1&mode=dark" width="100%" alt="Battuuu selected projects" />
 </picture>
 </td>
 <td width="42%" valign="top">
-<h3><a href="https://github.com/SachinOnGitH/TicTacToe">TicTacToe</a></h3>
-<p>Code for TicTacToe game in Python3</p>
-<p><sub>Python · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/SachinOnGitH/TicTacToe">Read the repository →</a></p>
+<h3><a href="https://github.com/SachinOnGitH/portfolio">portfolio</a></h3>
+<p>A selected public project.</p>
+<p><sub>HTML · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/SachinOnGitH/portfolio">Read the repository →</a></p>
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/SachinOnGitH/local-helper">local-helper</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/SachinOnGitH/TicTacToe">TicTacToe</a></h3><p>Code for TicTacToe game in Python3</p><p><sub>Python · ⭐ 0</sub></p></td>
 <td width="33%" valign="top"><h3><a href="https://github.com/SachinOnGitH/SachinOnGitH">SachinOnGitH</a></h3><p>A selected public project.</p><p><sub>Open source · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/SachinOnGitH/CodeForcesSubmissions">CodeForcesSubmissions</a></h3><p>Accepted Codeforces solutions synced by Codeforces → GitHub Sync</p><p><sub>Java · ⭐ 0</sub></p></td>
 </tr>
 </table>
 
@@ -85,8 +86,11 @@
 
 <table width="100%">
 <tr>
-<td width="50%" align="center"><strong>Java</strong><br /><sub>99% of public code</sub></td>
-<td width="50%" align="center"><strong>Python</strong><br /><sub>1% of public code</sub></td>
+<td width="20%" align="center"><strong>Java</strong><br /><sub>65% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>18% of public code</sub></td>
+<td width="20%" align="center"><strong>PLpgSQL</strong><br /><sub>10% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>5% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>2% of public code</sub></td>
 </tr>
 </table>
 
